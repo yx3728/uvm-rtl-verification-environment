@@ -1,0 +1,8 @@
+tests:
+  - name: fifo_random_test
+    seeds: [1, 7, 19, 42]
+    goal: constrained-random ordering, fill-level, overflow, and underflow stress
+  - name: fifo_reset_test
+    seeds: [5, 13]
+    goal: reset during idle and active traffic
+

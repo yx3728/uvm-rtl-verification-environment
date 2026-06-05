@@ -1,0 +1,11 @@
+work/
+logs/
+waves/
+*.vcd
+*.fst
+*.wlf
+*.log
+*.ucdb
+__pycache__/
+*.py[cod]
+
